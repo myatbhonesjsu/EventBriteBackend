@@ -1,5 +1,3 @@
-# EventBriteBackend
-
 ## Backend Setup
 
 ### Prereqs
